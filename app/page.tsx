@@ -248,15 +248,17 @@ export default function Home() {
               From first sketch to front door, we bring the right partners to
               the table—and keep everyone moving in the same direction.
             </p>
-            <a className="text-link text-link-light" href="#contact">
+            <a className="text-link text-link-light" href="/contractor-partnerships">
               Partner with Lovett Homes <ArrowIcon />
             </a>
           </div>
           <div className="partner-list">
             <div><span>01</span> Landowners</div>
-            <div><span>02</span> Builders &amp; designers</div>
-            <div><span>03</span> Local communities</div>
-            <div><span>04</span> Capital partners</div>
+            <div><span>02</span> Builders &amp; Designers</div>
+            <div><span>03</span> Local Communities</div>
+            <div><span>04</span> Capital Partners</div>
+            <div><span>05</span> Title Company Partners</div>
+            <div><span>06</span> Mortgage Company Partners</div>
           </div>
         </div>
       </section>
@@ -264,19 +266,22 @@ export default function Home() {
       <section className="about-section page-width" id="about">
         <div className="about-photo" role="img" aria-label="A welcoming home surrounded by trees" />
         <div className="about-copy">
-          <p className="eyebrow">PEOPLE FIRST. ALWAYS.</p>
+          <p className="eyebrow">PEOPLE. PLACE. PURPOSE.</p>
           <h2>
-            We&apos;re here for
-            <br />
-            what comes <em>next.</em>
+            We serve specific <em>communities.</em>
           </h2>
           <p>
-            Lovett Homes is an independent land development company built around a
-            simple belief: the most valuable thing we create is a place people
-            are proud to call their own.
+            Our Weld County Affordable Homes project welcomes urban and suburbanites
+            seeking a more grounded lifestyle. We are developing &quot;Mini-Farms&quot;
+            designed for those who want more INDEPENDENCE from today&apos;s systems.
+            You can raise &quot;micro-livestock&quot; with a goal of self-suffienct
+            living. Installation of solar &amp; batteries are permitted. Your 1/2
+            acre lot is a next step into farm lifestyle at the price of a new
+            starter home. Find freedom as a backyard farmer or suburban homesteader in
+            Weld County.
           </p>
-          <a className="text-link" href="#contact">
-            More about Lovett Homes <ArrowIcon />
+          <a className="text-link" href="/mini-farms">
+            See if Mini-Farms are for you? <ArrowIcon />
           </a>
         </div>
       </section>

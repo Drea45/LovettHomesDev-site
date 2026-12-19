@@ -686,6 +686,8 @@ a:hover .arrow-icon {
 .about-copy > p:not(.eyebrow) {
   max-width: 380px;
   margin-bottom: 23px;
+  font-size: 12px;
+  line-height: 1.7;
 }
 
 .contact-section {
@@ -706,6 +708,263 @@ a:hover .arrow-icon {
 
 .contact-inner .eyebrow {
   margin-bottom: 14px;
+}
+
+.contractor-section {
+  padding: 110px 0;
+  background: var(--cream);
+}
+
+.contractor-inner {
+  display: grid;
+  margin-top: 40px;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: clamp(40px, 8vw, 120px);
+  align-items: start;
+}
+
+.contractor-copy {
+  padding-top: 20px;
+}
+
+.contractor-copy h1 {
+  max-width: 450px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(46px, 5.5vw, 72px);
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  line-height: 1;
+}
+
+.contractor-copy > p:not(.eyebrow) {
+  max-width: 365px;
+  margin: 22px 0 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.contractor-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 36px;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.contractor-field {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.contractor-field--full,
+.contractor-form-footer {
+  grid-column: 1 / -1;
+}
+
+.contractor-field label {
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.contractor-field input,
+.contractor-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 12px/1.6 var(--body);
+}
+
+.contractor-field textarea {
+  min-height: 116px;
+  resize: vertical;
+}
+
+.contractor-field input::placeholder,
+.contractor-field textarea::placeholder {
+  color: #788178;
+  opacity: 1;
+}
+
+.contractor-field input:focus-visible,
+.contractor-field textarea:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.contractor-form-footer {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.contractor-form-note {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.contractor-submit {
+  border: 0;
+  color: white;
+  background: var(--green);
+  font-family: var(--body);
+  cursor: pointer;
+}
+
+.contractor-submit:hover:not(:disabled) {
+  color: white;
+  background: var(--green-deep);
+}
+
+.contractor-submit:focus-visible {
+  outline: 2px solid #c9ab72;
+  outline-offset: 5px;
+}
+
+.contractor-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.form-message {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.form-message--error {
+  color: #a32020;
+}
+
+.form-message--success {
+  color: var(--green);
+}
+
+.mini-farms-page {
+  padding: 90px 0 110px;
+  background: var(--cream);
+}
+
+.mini-farms-header {
+  max-width: 760px;
+  margin: 65px 0 55px;
+}
+
+.mini-farms-header h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+}
+
+.mini-farms-header > p:not(.eyebrow),
+.mini-farms-content p {
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.mini-farms-content {
+  max-width: 800px;
+}
+
+.mini-farms-content section {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+}
+
+.mini-farms-content h2 {
+  margin: 0 0 16px;
+  font-family: var(--display);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.mini-farms-content .mini-farms-interest {
+  padding-top: 48px;
+}
+
+.mini-farms-interest .contractor-form {
+  margin-top: 28px;
+}
+
+.dashboard-page {
+  padding-top: 70px;
+  padding-bottom: 90px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.dashboard-page h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+}
+
+.dashboard-warning {
+  margin: 28px 0;
+  padding: 14px;
+  border: 1px solid #d5b475;
+  background: #fff7e2;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dashboard-table-wrap {
+  overflow-x: auto;
+  background: white;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  min-width: 130px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-table th {
+  background: var(--cream);
+}
+
+.dashboard-table td a {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.dashboard-long-text {
+  white-space: pre-wrap;
 }
 
 .site-footer {
@@ -814,6 +1073,11 @@ a:hover .arrow-icon {
 
   .project-info p {
     margin-top: 6px;
+  }
+
+  .contractor-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
   }
 }
 
@@ -1020,6 +1284,20 @@ a:hover .arrow-icon {
 
   .contact-section {
     padding: 69px 0;
+  }
+
+  .contractor-section {
+    padding: 78px 0;
+  }
+
+  .contractor-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .contractor-field--full,
+  .contractor-form-footer {
+    grid-column: auto;
   }
 
   .contact-inner {
